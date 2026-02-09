@@ -1,0 +1,9 @@
+name: "Strategic Analysis Task"
+description: >
+  Using the research summary, create a strategic market research report that includes:
+  - Executive Summary
+  - SWOT Analysis (Strengths, Weaknesses, Opportunities, Threats)
+  - Strategic Recommendations
+expected_output: >
+  A well-structured Markdown report ready to be saved as a .md file.
+agent: "Analyst"

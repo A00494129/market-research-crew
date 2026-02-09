@@ -1,0 +1,11 @@
+name: "Company Research Task"
+description: >
+  Research the company with the given domain. Collect:
+  - Company overview
+  - Products and services
+  - Target market
+  - Recent news and developments
+  - Key competitors
+expected_output: >
+  A structured research summary with clear sections for each of the above items.
+agent: "Researcher"
